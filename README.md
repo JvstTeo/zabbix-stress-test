@@ -26,11 +26,19 @@ cd zabbix-stress-test
 go build -o bin/zabbix-stress-test .
 ```
 
-Run the checks:
+Build and run static analysis:
+
+```bash
+go build ./...
+go vet ./...
+```
+
+The project currently has no automated tests. They will be added later.
+Once available, run them with:
+
 
 ```bash
 go test ./...
-go vet ./...
 ```
 
 ## Quick start
