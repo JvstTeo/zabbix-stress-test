@@ -1,0 +1,6 @@
+/zabbix-stress-test
+/bin/
+*.test
+*.out
+.env
+.env.*
